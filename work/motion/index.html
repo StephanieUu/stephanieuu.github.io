@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Motion — Jiahui Xu</title>
+  <meta name="description" content="Motion: Transparent workout-plan import and editable confirmation on Android. Turning messy local training folders, images, and PDFs into a structured plan with visible scan steps and review before import." />
+  <link rel="canonical" href="https://stephanieuu.github.io/work/motion/" />
+  <meta property="og:title" content="Motion — Jiahui Xu" />
+  <meta property="og:description" content="Motion: Transparent workout-plan import and editable confirmation on Android. Turning messy local training folders, images, and PDFs into a structured plan with visible scan steps and review before import." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stephanieuu.github.io/work/motion/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="site-brand" href="/">Jiahui Xu</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/#work" aria-current="page">Work</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#design">Design &amp; Interfaces</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="case-header">
+      <div class="container">
+        <div class="breadcrumb-row">
+          <a class="action-link" href="/#work">← Back to work</a>
+          <span class="mono" style="color:var(--ink-muted)">02 / 04 · UX Design · Software Engineering</span>
+        </div>
+        <div class="grid-12">
+          <div class="case-title-block">
+            <h1 class="case-h1">Motion</h1>
+            <p class="case-subtitle">Transparent workout-plan import and editable confirmation on Android</p>
+          </div>
+          <div class="case-actions">
+            <span class="mono" style="font-size:0.8rem;color:var(--ink-muted)">Solo Android build · repository not public</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="case-body">
+      <div class="container">
+        <div class="case-hero-media">
+          <figure class="media-frame media-frame--warm">
+  <img src="/assets/img/motion-import.webp" alt="Three-screen mobile interface for Motion showing Import Training Plan source options, five-step Scanning Your Plan progress, and editable Plan Preview with matched workout videos" width="1360" height="1156" fetchpriority="high" decoding="sync" />
+  <figcaption class="figure-caption">
+    <span class="figure-caption-text">Motion import flow across three mobile states: choosing a local source (folder, image, or PDF), tracking five explicit scan stages with file counts, and inspecting or editing matched days before confirming import.</span>
+    <button type="button" class="zoom-btn" data-lightbox-src="/assets/img/motion-import.webp" data-lightbox-alt="Three-screen mobile interface for Motion showing Import Training Plan source options, five-step Scanning Your Plan progress, and editable Plan Preview with matched workout videos" data-lightbox-caption="Motion import flow across three mobile states: choosing a local source (folder, image, or PDF), tracking five explicit scan stages with file counts, and inspecting or editing matched days before confirming import.">Inspect full size</button>
+  </figcaption>
+</figure>
+        </div>
+
+        <div class="spec-ledger" aria-label="Key project specifications">
+          <div class="spec-cell">
+  <span class="spec-label">Scope</span>
+  <span class="spec-value">Solo Android build</span>
+  <span class="spec-note">Requirements to implementation</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Input formats</span>
+  <span class="spec-value">Folders, images, PDFs</span>
+  <span class="spec-note">Local device sources</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Core safeguard</span>
+  <span class="spec-value">Editable preview</span>
+  <span class="spec-note">Confirm before saving</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Release status</span>
+  <span class="spec-value">Completed build</span>
+  <span class="spec-note">Not store-published or user-tested</span>
+</div>
+        </div>
+
+        <div class="role-strip">
+          <div><strong>Role:</strong> <span>Solo project — requirements, app architecture, interface design, and Android implementation.</span></div>
+          <div><strong>Stack:</strong> <span class="mono">Android, local file/folder parsing workflow, OCR/AI-assisted plan extraction boundary</span></div>
+        </div>
+
+
+        <div class="prose-block">
+          <p>Motion is a solo Android project designed to turn unstructured training folders, workout schedules, images, and PDFs into a day-by-day mobile plan. I owned requirements, architecture, interface design, and Android implementation, focusing on the moment where automated parsing is most likely to break trust: importing heterogeneous local files.</p>
+        </div>
+        <div class="prose-block">
+          <h2>Replacing opaque spinners with visible scan states</h2>
+          <p>Parsing mixed folders of videos, images, PDFs, and notes takes variable time and can misclassify files. Instead of faking a smooth progress percentage that the parser could not honestly estimate, the scanning screen breaks the pipeline into five named stages—reading folder structure, classifying file types, extracting plan details, matching videos to days, and generating a preview—alongside a live count of discovered files.</p>
+        </div>
+        <div class="prose-block">
+          <h2>Editable review before committing a plan</h2>
+          <p>Automated extraction treats file names and OCR output as proposals, never final truth. Before anything writes to the schedule, the Plan Preview screen surfaces day counts, rest days, matched video filenames, and per-day edits alongside a direct File List toggle and an explicit reminder that the plan remains editable after import.</p>
+        </div>
+        <div class="prose-block">
+          <h2>Implementation scope and boundaries</h2>
+          <p>Keeping parsing local meant deferring direct third-party cloud sync—marked honestly as &#x27;Coming Soon&#x27; in the import sheet while guiding users to select downloaded folders instead. The build is complete and demonstrated through the running interface screens shown here, but it has not been released on an app store, formally usability tested, or evaluated with active users.</p>
+        </div>
+
+      </div>
+    </article>
+
+    <nav class="container case-pager" aria-label="Case study pagination">
+      <a class="action-link" href="/#work">← All selected work</a>
+      <a class="action-link" href="/work/signtrack/">Next: SignTrack →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Jiahui Xu · Linköping, Sweden</span>
+      <span>Static HTML/CSS/JS · No tracking · <a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">github.com/StephanieUu</a></span>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

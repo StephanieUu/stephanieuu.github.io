@@ -1,0 +1,388 @@
+{
+  "evaluationTimestampUtc": "2026-12-26T21:52:04Z",
+  "dataset": "Middlebury Stereo Evaluation v3 (trainingQ, 15 pairs)",
+  "disclaimer": "Local quarter-resolution non-occluded evaluation; NOT official Middlebury bad2 or leaderboard ranking.",
+  "errorThresholdPx": 2.0,
+  "summary": {
+    "sgbm": {
+      "label": "StereoSGBM",
+      "config": "blockSize=5, SGBM_3WAY, P1=200, P2=800, uniquenessRatio=10",
+      "failureRatePct": 24.84,
+      "coveragePct": 84.05,
+      "ownDispMaePx": 1.971,
+      "commonDispMaePx": 1.058,
+      "runtimeMedianMs": 37.61
+    },
+    "bm": {
+      "label": "StereoBM",
+      "config": "blockSize=15, OpenCV recorded defaults",
+      "failureRatePct": 39.92,
+      "coveragePct": 65.14,
+      "ownDispMaePx": 1.391,
+      "commonDispMaePx": 1.253,
+      "runtimeMedianMs": 16.77
+    }
+  },
+  "scenes": [
+    {
+      "scene": "Adirondack",
+      "size": "718x496",
+      "ndisp": 73,
+      "numDisparities": 80,
+      "refValidPixels": 325114,
+      "commonValidPixels": 234343,
+      "sgbm": {
+        "failureRatePct": 15.6,
+        "coveragePct": 88.54,
+        "ownDispMaePx": 1.004,
+        "commonDispMaePx": 0.734,
+        "depthMaeM": 0.028,
+        "runtimeMedianMs": 37.25
+      },
+      "bm": {
+        "failureRatePct": 30.4,
+        "coveragePct": 73.36,
+        "ownDispMaePx": 1.194,
+        "commonDispMaePx": 1.057,
+        "depthMaeM": 0.032,
+        "runtimeMedianMs": 18.58
+      }
+    },
+    {
+      "scene": "ArtL",
+      "size": "347x277",
+      "ndisp": 64,
+      "numDisparities": 64,
+      "refValidPixels": 72963,
+      "commonValidPixels": 43967,
+      "sgbm": {
+        "failureRatePct": 31.61,
+        "coveragePct": 80.22,
+        "ownDispMaePx": 2.602,
+        "commonDispMaePx": 1.801,
+        "depthMaeM": 0.065,
+        "runtimeMedianMs": 7.11
+      },
+      "bm": {
+        "failureRatePct": 40.51,
+        "coveragePct": 65.97,
+        "ownDispMaePx": 1.39,
+        "commonDispMaePx": 1.22,
+        "depthMaeM": 0.031,
+        "runtimeMedianMs": 11.25
+      }
+    },
+    {
+      "scene": "Jadeplant",
+      "size": "659x497",
+      "ndisp": 160,
+      "numDisparities": 160,
+      "refValidPixels": 246214,
+      "commonValidPixels": 115955,
+      "sgbm": {
+        "failureRatePct": 35.55,
+        "coveragePct": 73.22,
+        "ownDispMaePx": 4.102,
+        "commonDispMaePx": 2.393,
+        "depthMaeM": 0.038,
+        "runtimeMedianMs": 52.38
+      },
+      "bm": {
+        "failureRatePct": 56.98,
+        "coveragePct": 48.26,
+        "ownDispMaePx": 4.067,
+        "commonDispMaePx": 3.594,
+        "depthMaeM": 0.04,
+        "runtimeMedianMs": 21.16
+      }
+    },
+    {
+      "scene": "Motorcycle",
+      "size": "741x497",
+      "ndisp": 70,
+      "numDisparities": 80,
+      "refValidPixels": 319078,
+      "commonValidPixels": 255983,
+      "sgbm": {
+        "failureRatePct": 12.58,
+        "coveragePct": 91.15,
+        "ownDispMaePx": 0.764,
+        "commonDispMaePx": 0.51,
+        "depthMaeM": 0.038,
+        "runtimeMedianMs": 37.11
+      },
+      "bm": {
+        "failureRatePct": 22.71,
+        "coveragePct": 80.61,
+        "ownDispMaePx": 0.748,
+        "commonDispMaePx": 0.703,
+        "depthMaeM": 0.033,
+        "runtimeMedianMs": 15.06
+      }
+    },
+    {
+      "scene": "MotorcycleE",
+      "size": "741x497",
+      "ndisp": 70,
+      "numDisparities": 80,
+      "refValidPixels": 319078,
+      "commonValidPixels": 230722,
+      "sgbm": {
+        "failureRatePct": 25.33,
+        "coveragePct": 81.75,
+        "ownDispMaePx": 2.004,
+        "commonDispMaePx": 1.641,
+        "depthMaeM": 0.092,
+        "runtimeMedianMs": 41.63
+      },
+      "bm": {
+        "failureRatePct": 23.35,
+        "coveragePct": 80.09,
+        "ownDispMaePx": 0.776,
+        "commonDispMaePx": 0.648,
+        "depthMaeM": 0.034,
+        "runtimeMedianMs": 15.28
+      }
+    },
+    {
+      "scene": "Piano",
+      "size": "707x481",
+      "ndisp": 65,
+      "numDisparities": 80,
+      "refValidPixels": 293954,
+      "commonValidPixels": 202083,
+      "sgbm": {
+        "failureRatePct": 24.72,
+        "coveragePct": 87.02,
+        "ownDispMaePx": 1.178,
+        "commonDispMaePx": 0.585,
+        "depthMaeM": 0.051,
+        "runtimeMedianMs": 41.45
+      },
+      "bm": {
+        "failureRatePct": 34.89,
+        "coveragePct": 70.07,
+        "ownDispMaePx": 0.743,
+        "commonDispMaePx": 0.663,
+        "depthMaeM": 0.031,
+        "runtimeMedianMs": 14.45
+      }
+    },
+    {
+      "scene": "PianoL",
+      "size": "707x481",
+      "ndisp": 65,
+      "numDisparities": 80,
+      "refValidPixels": 293954,
+      "commonValidPixels": 122942,
+      "sgbm": {
+        "failureRatePct": 51.82,
+        "coveragePct": 67.98,
+        "ownDispMaePx": 8.073,
+        "commonDispMaePx": 2.488,
+        "depthMaeM": 0.249,
+        "runtimeMedianMs": 34.81
+      },
+      "bm": {
+        "failureRatePct": 56.95,
+        "coveragePct": 47.61,
+        "ownDispMaePx": 1.395,
+        "commonDispMaePx": 1.136,
+        "depthMaeM": 0.057,
+        "runtimeMedianMs": 13.9
+      }
+    },
+    {
+      "scene": "Pipes",
+      "size": "735x485",
+      "ndisp": 75,
+      "numDisparities": 80,
+      "refValidPixels": 281630,
+      "commonValidPixels": 213048,
+      "sgbm": {
+        "failureRatePct": 15.81,
+        "coveragePct": 90.27,
+        "ownDispMaePx": 1.338,
+        "commonDispMaePx": 0.997,
+        "depthMaeM": 0.144,
+        "runtimeMedianMs": 35.48
+      },
+      "bm": {
+        "failureRatePct": 28.94,
+        "coveragePct": 76.91,
+        "ownDispMaePx": 1.532,
+        "commonDispMaePx": 1.34,
+        "depthMaeM": 0.145,
+        "runtimeMedianMs": 15.4
+      }
+    },
+    {
+      "scene": "Playroom",
+      "size": "699x476",
+      "ndisp": 83,
+      "numDisparities": 96,
+      "refValidPixels": 267707,
+      "commonValidPixels": 167957,
+      "sgbm": {
+        "failureRatePct": 21.52,
+        "coveragePct": 86.01,
+        "ownDispMaePx": 1.324,
+        "commonDispMaePx": 0.73,
+        "depthMaeM": 0.046,
+        "runtimeMedianMs": 49.05
+      },
+      "bm": {
+        "failureRatePct": 40.38,
+        "coveragePct": 64.46,
+        "ownDispMaePx": 1.094,
+        "commonDispMaePx": 0.937,
+        "depthMaeM": 0.033,
+        "runtimeMedianMs": 20.52
+      }
+    },
+    {
+      "scene": "Playtable",
+      "size": "680x463",
+      "ndisp": 73,
+      "numDisparities": 80,
+      "refValidPixels": 271467,
+      "commonValidPixels": 150256,
+      "sgbm": {
+        "failureRatePct": 19.33,
+        "coveragePct": 89.46,
+        "ownDispMaePx": 1.124,
+        "commonDispMaePx": 0.895,
+        "depthMaeM": 0.042,
+        "runtimeMedianMs": 32.18
+      },
+      "bm": {
+        "failureRatePct": 52.24,
+        "coveragePct": 56.14,
+        "ownDispMaePx": 3.1,
+        "commonDispMaePx": 3.045,
+        "depthMaeM": 0.15,
+        "runtimeMedianMs": 12.72
+      }
+    },
+    {
+      "scene": "PlaytableP",
+      "size": "681x462",
+      "ndisp": 73,
+      "numDisparities": 80,
+      "refValidPixels": 271719,
+      "commonValidPixels": 158291,
+      "sgbm": {
+        "failureRatePct": 16.96,
+        "coveragePct": 89.5,
+        "ownDispMaePx": 0.849,
+        "commonDispMaePx": 0.724,
+        "depthMaeM": 0.035,
+        "runtimeMedianMs": 34.69
+      },
+      "bm": {
+        "failureRatePct": 46.59,
+        "coveragePct": 59.13,
+        "ownDispMaePx": 1.202,
+        "commonDispMaePx": 1.135,
+        "depthMaeM": 0.05,
+        "runtimeMedianMs": 14.22
+      }
+    },
+    {
+      "scene": "Recycle",
+      "size": "720x486",
+      "ndisp": 65,
+      "numDisparities": 80,
+      "refValidPixels": 317813,
+      "commonValidPixels": 221954,
+      "sgbm": {
+        "failureRatePct": 15.99,
+        "coveragePct": 88.21,
+        "ownDispMaePx": 0.715,
+        "commonDispMaePx": 0.503,
+        "depthMaeM": 0.019,
+        "runtimeMedianMs": 49.13
+      },
+      "bm": {
+        "failureRatePct": 33.79,
+        "coveragePct": 70.62,
+        "ownDispMaePx": 0.778,
+        "commonDispMaePx": 0.731,
+        "depthMaeM": 0.021,
+        "runtimeMedianMs": 20.12
+      }
+    },
+    {
+      "scene": "Shelves",
+      "size": "738x497",
+      "ndisp": 60,
+      "numDisparities": 64,
+      "refValidPixels": 304917,
+      "commonValidPixels": 171743,
+      "sgbm": {
+        "failureRatePct": 30.98,
+        "coveragePct": 84.53,
+        "ownDispMaePx": 1.677,
+        "commonDispMaePx": 0.916,
+        "depthMaeM": 0.071,
+        "runtimeMedianMs": 30.89
+      },
+      "bm": {
+        "failureRatePct": 49.14,
+        "coveragePct": 57.53,
+        "ownDispMaePx": 1.208,
+        "commonDispMaePx": 1.045,
+        "depthMaeM": 0.046,
+        "runtimeMedianMs": 17.59
+      }
+    },
+    {
+      "scene": "Teddy",
+      "size": "450x375",
+      "ndisp": 64,
+      "numDisparities": 64,
+      "refValidPixels": 146765,
+      "commonValidPixels": 111997,
+      "sgbm": {
+        "failureRatePct": 14.2,
+        "coveragePct": 90.4,
+        "ownDispMaePx": 0.879,
+        "commonDispMaePx": 0.367,
+        "depthMaeM": 0.019,
+        "runtimeMedianMs": 11.24
+      },
+      "bm": {
+        "failureRatePct": 27.73,
+        "coveragePct": 76.72,
+        "ownDispMaePx": 0.558,
+        "commonDispMaePx": 0.516,
+        "depthMaeM": 0.012,
+        "runtimeMedianMs": 10.29
+      }
+    },
+    {
+      "scene": "Vintage",
+      "size": "722x480",
+      "ndisp": 190,
+      "numDisparities": 192,
+      "refValidPixels": 309398,
+      "commonValidPixels": 149943,
+      "sgbm": {
+        "failureRatePct": 40.65,
+        "coveragePct": 72.41,
+        "ownDispMaePx": 1.934,
+        "commonDispMaePx": 0.595,
+        "depthMaeM": 0.048,
+        "runtimeMedianMs": 69.71
+      },
+      "bm": {
+        "failureRatePct": 54.27,
+        "coveragePct": 49.59,
+        "ownDispMaePx": 1.074,
+        "commonDispMaePx": 1.021,
+        "depthMaeM": 0.017,
+        "runtimeMedianMs": 30.99
+      }
+    }
+  ]
+}

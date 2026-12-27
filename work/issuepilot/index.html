@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IssuePilot — Jiahui Xu</title>
+  <meta name="description" content="IssuePilot: Human-in-the-loop GitHub issue triage and cross-repository audit. Why a 0.797 macro-F1 classifier still drops to 0.605 on unseen repositories—and how the review UI keeps maintainers in control." />
+  <link rel="canonical" href="https://stephanieuu.github.io/work/issuepilot/" />
+  <meta property="og:title" content="IssuePilot — Jiahui Xu" />
+  <meta property="og:description" content="IssuePilot: Human-in-the-loop GitHub issue triage and cross-repository audit. Why a 0.797 macro-F1 classifier still drops to 0.605 on unseen repositories—and how the review UI keeps maintainers in control." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stephanieuu.github.io/work/issuepilot/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="site-brand" href="/">Jiahui Xu</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/#work" aria-current="page">Work</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#design">Design &amp; Interfaces</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="case-header">
+      <div class="container">
+        <div class="breadcrumb-row">
+          <a class="action-link" href="/#work">← Back to work</a>
+          <span class="mono" style="color:var(--ink-muted)">04 / 04 · UX Design · Software Engineering · Data Analytics</span>
+        </div>
+        <div class="grid-12">
+          <div class="case-title-block">
+            <h1 class="case-h1">IssuePilot</h1>
+            <p class="case-subtitle">Human-in-the-loop GitHub issue triage and cross-repository audit</p>
+          </div>
+          <div class="case-actions">
+            <div class="btn-group"><a class="btn btn--primary" href="https://github.com/StephanieUu/issuepilot" target="_blank" rel="noopener noreferrer">Source code ↗</a><a class="btn" href="https://github.com/StephanieUu/issuepilot/blob/main/docs/DATA_CARD.md" target="_blank" rel="noopener noreferrer">View data card ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="case-body">
+      <div class="container">
+        <div class="case-hero-media">
+          <figure class="media-frame">
+  <img src="/assets/img/issuepilot-review.webp" alt="IssuePilot Review screen displaying a predicted feature category at 30.7 percent confidence, an unconfirmed duplicate candidate from pallets/click, an editable reply box, and a saved Edit decision" width="1366" height="1120" fetchpriority="high" decoding="sync" />
+  <figcaption class="figure-caption">
+    <span class="figure-caption-text">IssuePilot Review tab running on public pallets/click issues: low-confidence prediction (30.7%), unconfirmed MiniLM duplicate candidate (0.627 cosine similarity), editable reply draft, and saved local review decision.</span>
+    <button type="button" class="zoom-btn" data-lightbox-src="/assets/img/issuepilot-review.webp" data-lightbox-alt="IssuePilot Review screen displaying a predicted feature category at 30.7 percent confidence, an unconfirmed duplicate candidate from pallets/click, an editable reply box, and a saved Edit decision" data-lightbox-caption="IssuePilot Review tab running on public pallets/click issues: low-confidence prediction (30.7%), unconfirmed MiniLM duplicate candidate (0.627 cosine similarity), editable reply draft, and saved local review decision.">Inspect full size</button>
+  </figcaption>
+</figure>
+        </div>
+
+        <div class="spec-ledger" aria-label="Key project specifications">
+          <div class="spec-cell">
+  <span class="spec-label">V2 dataset</span>
+  <span class="spec-value">609 issues / 4 repos</span>
+  <span class="spec-note">487 train, 122 held out, 0 exact dupes</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Random holdout</span>
+  <span class="spec-value">0.811 acc · 0.797 F1</span>
+  <span class="spec-note">0.811475 acc / 0.796815 macro-F1</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Leave-one-repo-out</span>
+  <span class="spec-value">0.677 acc · 0.605 F1</span>
+  <span class="spec-note">0.676519 acc / 0.604946 macro-F1</span>
+</div><div class="spec-cell">
+  <span class="spec-label">Repo-only confound</span>
+  <span class="spec-value">0.199 macro-F1</span>
+  <span class="spec-note">0.199262 diagnostic check</span>
+</div>
+        </div>
+
+        <div class="role-strip">
+          <div><strong>Role:</strong> <span>Independent portfolio project — read-only GitHub importer, TF-IDF + Logistic Regression classifier, MiniLM duplicate candidate retrieval, local SQLite audit log, Streamlit review UI, and V2 repository-holdout evaluation.</span></div>
+          <div><strong>Stack:</strong> <span class="mono">Python 3.11, Streamlit, scikit-learn, sentence-transformers (MiniLM), SQLite, pytest, Ruff</span></div>
+        </div>
+
+
+        <div class="prose-block">
+          <p>IssuePilot is a local-first Streamlit triage workbench that imports public GitHub issues, proposes a category and unconfirmed duplicate candidates, and prepares an editable reply draft for human sign-off. The project pairs a lightweight classifier with a V2 cross-repository evaluation built specifically to test how much accuracy survives outside its training repositories.</p>
+        </div>
+        <div class="prose-block">
+          <h2>Cross-repository drop: 0.797 to 0.605 macro-F1</h2>
+          <p>On the measured V2 snapshot of 609 public issues across four repositories (vscode, streamlit, pandas, scikit-learn; 487 train / 122 held out with zero exact-duplicate leakage), the TF-IDF and Logistic Regression classifier achieved 0.811475 accuracy and 0.796815 macro-F1 on a stratified random split. Holding out one repository at a time lowered pooled performance to 0.676519 accuracy and 0.604946 macro-F1—a 19.2-point macro-F1 drop showing that label vocabularies and issue templates shift sharply between projects.</p>
+        </div>
+        <div class="case-figure-band">
+          <figure class="media-frame">
+  <img src="/assets/img/issuepilot-analytics.webp" alt="IssuePilot Analytics screen comparing V2 random holdout metrics of 0.811 accuracy and 0.797 macro-F1 against pooled cross-repository holdout metrics of 0.677 and 0.605" width="1366" height="1120" loading="lazy" decoding="async" />
+  <figcaption class="figure-caption">
+    <span class="figure-caption-text">Analytics tab displaying local review history alongside both V2 evaluation regimes: random holdout (0.811 accuracy / 0.797 macro-F1) and pooled cross-repository holdout (0.677 / 0.605).</span>
+    <button type="button" class="zoom-btn" data-lightbox-src="/assets/img/issuepilot-analytics.webp" data-lightbox-alt="IssuePilot Analytics screen comparing V2 random holdout metrics of 0.811 accuracy and 0.797 macro-F1 against pooled cross-repository holdout metrics of 0.677 and 0.605" data-lightbox-caption="Analytics tab displaying local review history alongside both V2 evaluation regimes: random holdout (0.811 accuracy / 0.797 macro-F1) and pooled cross-repository holdout (0.677 / 0.605).">Inspect full size</button>
+  </figcaption>
+</figure>
+          <div class="figure-summary-box">
+            <strong>V2 evaluation summary (609 public issues, 4 repos, 0 exact duplicate leakage):</strong> Stratified random holdout (487 train / 122 test) = 0.811475 accuracy, 0.796815 macro-F1 · Pooled leave-one-repository-out = 0.676519 accuracy, 0.604946 macro-F1 · Repository-only confounding check = 0.199262 macro-F1.
+          </div>
+        </div>
+        <div class="prose-block">
+          <h2>Keeping the reviewer in charge of drafts and duplicates</h2>
+          <p>Because cross-repo confidence can be low (such as 30.7% on an unseen pallets/click issue shown in the review screen), the interface never posts automatically. Duplicate suggestions from MiniLM cosine retrieval are explicitly labelled unconfirmed above an uncalibrated 0.55 threshold, reply drafts open editable, and every Approve, Edit, or Reject choice is recorded to append-only local SQLite history.</p>
+        </div>
+        <div class="prose-block">
+          <h2>Local-first limits and privacy boundaries</h2>
+          <p>GitHub access stays strictly read-only, datasets and model caches remain ignored locally, and pattern-based redaction has limited coverage on self-disclosed text in public issues. IssuePilot is a completed local portfolio MVP inspired by publicly documented BUILDARENA 2026 themes—unaffiliated with BUILDARENA, with no production deployment or recorded external maintainer usage.</p>
+        </div>
+
+      </div>
+    </article>
+
+    <nav class="container case-pager" aria-label="Case study pagination">
+      <a class="action-link" href="/#work">← All selected work</a>
+      <a class="action-link" href="/work/stereospace/">Next: StereoSpace →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Jiahui Xu · Linköping, Sweden</span>
+      <span>Static HTML/CSS/JS · No tracking · <a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">github.com/StephanieUu</a></span>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jiahui Xu — Computer Graphics, Vision &amp; Interfaces</title>
+  <meta name="description" content="Portfolio of Jiahui Xu, Computer Science MSc student at Linköping University specialising in computer graphics, computer vision, data evaluation, software engineering, and workflow interfaces." />
+  <link rel="canonical" href="https://stephanieuu.github.io/" />
+  <meta property="og:title" content="Jiahui Xu — Computer Graphics, Vision &amp; Interfaces" />
+  <meta property="og:description" content="Portfolio of Jiahui Xu, Computer Science MSc student at Linköping University specialising in computer graphics, computer vision, data evaluation, software engineering, and workflow interfaces." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stephanieuu.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="site-brand" href="/">Jiahui Xu</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="/#work" aria-current="page">Work</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#design">Design &amp; Interfaces</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro-band" aria-label="Introduction">
+      <div class="container grid-12">
+        <p class="intro-lead">I study computer science at Linköping University, specialising in computer graphics. My recent work looks at how people inspect depth maps, track movement, and review machine predictions.</p>
+        <div class="intro-meta">
+          <span>MSc Computer Science · Computer Graphics</span>
+          <span>Linköping University · Sweden</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work-section" aria-label="Selected work">
+      <div class="container">
+        <!-- 01 StereoSpace: Full-width editorial lead plate -->
+        <article class="plate-entry">
+          <div class="plate-header">
+            <div class="plate-title-group">
+              <span class="plate-num">01 / 04</span>
+              <h2 class="plate-title"><a href="/work/stereospace/">StereoSpace</a></h2>
+            </div>
+            <span class="plate-domains">Computer Graphics · Computer Vision · Data Analytics</span>
+          </div>
+          <div class="grid-12 lead-plate-grid">
+            <div class="lead-plate-media">
+              <figure class="media-frame media-frame--dark">
+                <a class="media-link" href="/work/stereospace/">
+                  <img src="/assets/img/stereospace-depth.webp" alt="StereoSpace desktop view showing the Adirondack left RGB photo beside its StereoSGBM depth map and pixel probe readout of 1.670 m versus 1.664 m reference" width="988" height="724" decoding="async" fetchpriority="high" />
+                </a>
+                <figcaption class="figure-caption">
+                  <span class="figure-caption-text">Adirondack (Middlebury 2014, quarter resolution) — left RGB input, StereoSGBM metric depth map, and pixel probe. Gray marks invalid disparity.</span>
+                  <a class="action-link" href="/work/stereospace/">Open benchmark →</a>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="lead-plate-aside">
+              <p class="plate-summary">Why mean disparity error alone selects the wrong stereo matcher across 15 Middlebury trainingQ pairs.</p>
+              <ul class="mini-ledger">
+                <li><span class="k">Failure rate on R</span><span class="v">24.84% SGBM vs 39.92% BM</span></li>
+                <li><span class="k">Valid coverage</span><span class="v">84.05% vs 65.14%</span></li>
+                <li><span class="k">Common-valid MAE</span><span class="v">1.058 vs 1.253 px</span></li>
+              </ul>
+              <a class="action-link" href="/work/stereospace/">Read StereoSpace case study →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 Motion: Mobile interface rhythm break -->
+        <article class="plate-entry">
+          <div class="plate-header">
+            <div class="plate-title-group">
+              <span class="plate-num">02 / 04</span>
+              <h2 class="plate-title"><a href="/work/motion/">Motion</a></h2>
+            </div>
+            <span class="plate-domains">UX Design · Software Engineering</span>
+          </div>
+          <div class="grid-12">
+            <div class="offset-plate-copy">
+              <p class="plate-summary">Turning messy local training folders, images, and PDFs into a structured plan with visible scan steps and review before import.</p>
+              <ul class="mini-ledger">
+                <li><span class="k">Role</span><span class="v">Solo Android design &amp; build</span></li>
+                <li><span class="k">Core decision</span><span class="v">5 named scan steps + editable preview</span></li>
+                <li><span class="k">Boundary</span><span class="v">Completed build; not store-published</span></li>
+              </ul>
+              <a class="action-link" href="/work/motion/">Read Motion case study →</a>
+            </div>
+            <div class="offset-plate-media">
+              <figure class="media-frame media-frame--warm">
+                <a class="media-link" href="/work/motion/">
+                  <img src="/assets/img/motion-import.webp" alt="Three-screen mobile interface for Motion showing Import Training Plan source options, five-step Scanning Your Plan progress, and editable Plan Preview with matched workout videos" width="1360" height="1156" loading="lazy" decoding="async" />
+                </a>
+                <figcaption class="figure-caption">
+                  <span class="figure-caption-text">Three mobile import states: local folder/image/PDF selection, named scanning steps, and editable day-by-day preview.</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 SignTrack (5 cols) & 04 IssuePilot (7 cols) staggered pair -->
+        <div class="grid-12 staggered-pair">
+          <article class="pair-col-5">
+            <div class="plate-header">
+              <div class="plate-title-group">
+                <span class="plate-num">03 / 04</span>
+                <h2 class="plate-title"><a href="/work/signtrack/">SignTrack</a></h2>
+              </div>
+              <span class="plate-domains">Computer Vision · Data</span>
+            </div>
+            <figure class="media-frame" style="margin-bottom:14px">
+              <a class="media-link" href="/work/signtrack/">
+                <img src="/assets/img/signtrack-confusion.webp" alt="SignTrack held-out test confusion matrix across six ASL classes showing strong recall on bird, home, and water and major confusion between drink and home" width="1040" height="880" loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="figure-caption">
+                <span class="figure-caption-text">Held-out test confusion matrix (4 unseen signers, 445 sequences).</span>
+              </figcaption>
+            </figure>
+            <p class="plate-summary" style="margin-bottom:12px">Separating live MediaPipe webcam hand tracking from an offline six-class ASL baseline that drops 7.70 pp on unseen signers.</p>
+            <p class="mono" style="margin:0 0 12px;font-size:0.82rem;color:var(--ink-muted)">Val 71.97% → Test 64.27% (−7.70 pp) · Live 1-hand 18.52 FPS</p>
+            <a class="action-link" href="/work/signtrack/">Read SignTrack case study →</a>
+          </article>
+
+          <article class="pair-col-7">
+            <div class="plate-header">
+              <div class="plate-title-group">
+                <span class="plate-num">04 / 04</span>
+                <h2 class="plate-title"><a href="/work/issuepilot/">IssuePilot</a></h2>
+              </div>
+              <span class="plate-domains">UX · Engineering · Data</span>
+            </div>
+            <figure class="media-frame" style="margin-bottom:14px">
+              <a class="media-link" href="/work/issuepilot/">
+                <img src="/assets/img/issuepilot-review.webp" alt="IssuePilot Review screen displaying a predicted feature category at 30.7 percent confidence, an unconfirmed duplicate candidate from pallets/click, an editable reply box, and a saved Edit decision" width="1366" height="1120" loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="figure-caption">
+                <span class="figure-caption-text">Local Streamlit review tab on public pallets/click issues: low-confidence prediction, unconfirmed duplicate candidate, and editable draft.</span>
+              </figcaption>
+            </figure>
+            <p class="plate-summary" style="margin-bottom:12px">Why a 0.797 macro-F1 classifier still drops to 0.605 on unseen repositories—and how the review UI keeps maintainers in control.</p>
+            <p class="mono" style="margin:0 0 12px;font-size:0.82rem;color:var(--ink-muted)">V2 Random macro-F1 0.797 → Leave-one-repo-out 0.605 (609 issues / 4 repos)</p>
+            <a class="action-link" href="/work/issuepilot/">Read IssuePilot case study →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="archive" class="index-section" aria-label="Additional technical work">
+      <div class="container">
+        <div class="section-heading-row">
+          <h2 class="section-heading">More engineering &amp; analysis</h2>
+          <p class="section-note">Compact index with concrete results, role boundaries, and public repositories.</p>
+        </div>
+        <div class="archive-list">
+          <article class="archive-row">
+  <div>
+    <h3 class="archive-title">Painting Style Classification</h3>
+    <span class="archive-meta">Computer Vision · LiU TNM114 (2-person)</span>
+  </div>
+  <p class="archive-summary">Owned data pipeline and model development while a teammate led training and evaluation. Partial ResNet18 fine-tuning reached 69.70 ± 1.65% test accuracy (0.6907 ± 0.0157 macro-F1) across 3 seeds on 264 NGA test rows across five styles; a separate external museum check was kept out of the NGA test split.</p>
+  <a class="archive-link" href="https://github.com/StephanieUu/TNM114-Painting-Style-Classification" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">LoopCase</h3>
+    <span class="archive-meta">Data Analytics · Independent study</span>
+  </div>
+  <p class="archive-summary">Independent response to the public Relooped Packaging Challenge 2026 brief (unaffiliated, not submitted). Default 3-year model estimates DKK 763,378 TCO for automated cup return versus DKK 295,200 single-use, concluding investment should be deferred until operating costs are validated.</p>
+  <a class="archive-link" href="https://github.com/StephanieUu/loopcase" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">GridEvidence</h3>
+    <span class="archive-meta">AI Systems · Local CPU benchmark</span>
+  </div>
+  <p class="archive-summary">Local CPU comparison of raw prompting, RAG, and tool-using agents on public Strathclyde HVDC simulation data (12 questions, Qwen3-4B). Tool use raised quantitative accuracy from 0/7 to 5/7 with 12/12 valid citations, while 2/12 multi-tool queries stopped partially under the 4k context ceiling; rubric review was AI-assisted, not HVDC-expert audited.</p>
+  <a class="archive-link" href="https://github.com/StephanieUu/gridevidence" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">LabelCheck</h3>
+    <span class="archive-meta">Computer Vision · Controlled benchmark</span>
+  </div>
+  <p class="archive-summary">Offline ZXing-C++ and OpenCV benchmark across 180 frozen synthetic Code 128 barcodes. Honest negative finding: fixed CLAHE + unsharp-mask retry recovered 0 of 80 unreadable samples (48.89% correct unchanged) while raising median decode latency from 2.69 ms to 4.36 ms.</p>
+  <a class="archive-link" href="https://github.com/StephanieUu/labelcheck" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="design" class="index-section" aria-label="Design and interface work">
+      <div class="container">
+        <div class="section-heading-row">
+          <h2 class="section-heading">Design &amp; workflow interfaces</h2>
+          <p class="section-note">Interface decisions across mobile builds, human-in-the-loop tools, clinic queues, and concept studies.</p>
+        </div>
+        <div class="archive-list">
+          <article class="archive-row">
+  <div>
+    <h3 class="archive-title">Motion — Workout Import Flow</h3>
+    <span class="archive-meta">Featured case study · Android UX</span>
+  </div>
+  <p class="archive-summary">Five-stage scan feedback and editable plan confirmation designed so users can catch parsing errors before saving.</p>
+  <a class="archive-link" href="/work/motion/">Read case study →</a>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">IssuePilot — Review Workbench</h3>
+    <span class="archive-meta">Featured case study · Human-in-the-loop UI</span>
+  </div>
+  <p class="archive-summary">Surfaces low model confidence, uncalibrated duplicate candidates, and editable reply drafts without automating away reviewer sign-off.</p>
+  <a class="archive-link" href="/work/issuepilot/">Read case study →</a>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">MediCare Clinic App</h3>
+    <span class="archive-meta">Team project · Clinic workflow UI</span>
+  </div>
+  <p class="archive-summary">Role-based React, Vite, SQLite, and Socket.io demonstration where I worked on workflow structure, front end, and feature integration so patient booking actions and the doctor&#x27;s live queue agreed on appointment state. Prototype clinical screens are omitted from public redistribution.</p>
+  <span class="archive-meta">Index entry</span>
+</article><article class="archive-row">
+  <div>
+    <h3 class="archive-title">Mission Analysis Interface Study</h3>
+    <span class="badge-concept">Concept study</span>
+  </div>
+  <p class="archive-summary">Independent wireframe exploration mapping a first-time user from minimal mission setup through visible system progress to a readable result summary. Concept study only: no company data, no user testing, and no validated orbital outputs.</p>
+  <span class="archive-meta">Index entry</span>
+</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section" aria-label="About and contact">
+      <div class="container grid-12">
+        <div class="about-copy">
+          <h2 class="section-heading" style="margin-bottom:16px">About</h2>
+          <p>I am completing an MSc in Computer Science at Linköping University with a specialisation in Computer Graphics. My projects sit across stereo vision, machine-learning evaluation, data analysis, software engineering, and workflow-heavy interfaces.</p><p>Across graphics pipelines, vision benchmarks, and interactive tools, I focus on the same question: how to expose system state, error distributions, and failure boundaries clearly enough that a person can verify what happened and decide the next step.</p>
+          <ul class="discipline-list" aria-label="Areas of work">
+            <li>Computer Graphics</li><li>Computer Vision</li><li>Software Engineering</li><li>Data Analytics</li><li>UX Design</li>
+          </ul>
+        </div>
+        <div id="contact" class="contact-block">
+          <h3>Contact &amp; public code</h3>
+          <p>Public repositories, evaluation reports, and source code live on GitHub. For collaboration or project walkthroughs, reach out through my GitHub profile.</p>
+          <ul class="contact-ledger">
+            <li><span>GitHub</span><a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">github.com/StephanieUu ↗</a></li>
+            <li><span>Location</span><strong>Linköping, Sweden</strong></li>
+            <li><span>University</span><strong>Linköping University</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Jiahui Xu · Linköping, Sweden</span>
+      <span>Static HTML/CSS/JS · No tracking · <a href="https://github.com/StephanieUu" target="_blank" rel="noopener noreferrer">github.com/StephanieUu</a></span>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
