@@ -16,3 +16,11 @@ This portfolio site contains original portfolio text, layout, and evaluation fig
 
 ## IssuePilot Local Demonstration Figures
 - Review and Analytics screenshots capture public issue titles from `pallets/click` and V2 aggregate evaluation metrics from four public open-source repositories. Unaffiliated with BUILDARENA.
+
+## Aurora homepage
+
+- The interactive tabby, landscape, butterfly and sky were created for this portfolio with SVG, Canvas and JavaScript. The tabby draws on a personal reference photograph. The photograph is not included.
+- Autumn Terrain is the portfolio title for Jiahui Xu’s Linköping University course project *Procedural Generation of a Stylized Dynamic World* (TNM084, January 2026). The scene, tree graph and water views are figures 1, 10 and 18 of the report. Learning materials included Y. Umar’s *Procedural Stylized Worlds* and the Blender manual.
+- Motion shows screenshots of a local Android prototype. The Onyx Data work is an independent retrospective analysis of the [June 2024 DataDNA marketing challenge](https://www.zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges/onyx-data-june-2024). The page includes channel aggregates only. It was not a competition submission or a client engagement.
+- The interactive point cloud is derived from local StereoSGBM estimates on the Middlebury Adirondack pair. See the [StereoSpace data notice](https://github.com/StephanieUu/stereospace/blob/main/DATA_NOTICE.md).
+- DM Sans (DM Sans Project Authors) and IBM Plex Mono (IBM Corp.) are embedded under the SIL Open Font License 1.1. Copyright and licence texts are included in index.html.
