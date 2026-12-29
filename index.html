@@ -318,6 +318,27 @@ header .wordmark:hover .bloom{transform:rotate(135deg)}
 @media(min-width:1000px){#motion,#onyx{grid-column:span 6}}
 @media(min-width:813px) and (max-width:999px){.intro h2{font-size:8vw}}
 #case .next{letter-spacing:-.03em}
+
+/* About and footer share the hero theme. */
+#endFold{position:relative;isolation:isolate;display:flow-root}
+#endFold:before{content:'';position:absolute;inset:min(-6vw,-64px) 0 0;z-index:-1;background:var(--paper)}
+#work{z-index:1}
+body #endFold:before{background:radial-gradient(ellipse 52% 29% at 50% 95%,#ffdec6,transparent),linear-gradient(#ffe1cc,#ffeedc 29%,#fff8e9 74%)}
+body.night #endFold{color:#f7f1ff;--ink:#f7f1ff;--blue:#ffb494}
+body.night #endFold:before{background:
+radial-gradient(ellipse 29% 26% at 50% 84%,#e0a1a8a6,transparent 83%),
+radial-gradient(ellipse 61% 46% at 50% 92%,#7853a1 0%,transparent 80%),
+linear-gradient(#15122e 4%,#211943 42%,#35255c 76%,#392962 100%)}
+body.night .stroke path{stroke:#b7acff}
+body.night .bio{color:#ede8fa}
+body.night #loaf{filter:drop-shadow(0px -2px 1.5px #ffd8ac99)}
+body.night #contact:before{opacity:.42}
+#pinLights{position:absolute;bottom:0;inset-inline:0;width:100%;height:auto;pointer-events:none;z-index:-1;display:none}
+body.night #pinLights{display:block}
+@media(max-width:600px){
+body.night #endFold:before{background:radial-gradient(ellipse 75% 18% at 50% 86%,#cd8ea1 0%,#725294 42%,transparent 82%),linear-gradient(#15122e 3%,#221946 32%,#3b2b66 91%,#302450)}
+#pinLights{width:180%;left:-40%;bottom:3%}
+}
 </style><noscript><style>#menu,#wave,#light,.gallery{display:none}.tools .talk{display:flex}.simple a{display:block;color:var(--blue);font-size:1.55em;padding-block:.8em}</style></noscript></head>
 <body id="top" class="night">
 <header><a class="wordmark" href="#top" aria-label="Jiahui Xu, home"><svg class="bloom" viewBox="0 0 50 50" aria-hidden="true"><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(0 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(45 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(90 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(135 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(180 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(225 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(270 25 25)"/><ellipse cx="25" cy="12" rx="5.6" ry="12" transform="rotate(315 25 25)"/><circle cx="25" cy="25" r="6" fill="currentColor"/></svg><span class="byline">I study computer graphics<br>and build interactive tools.</span><span class="backname">JIAHUI XU</span></a><div class="tools">
@@ -535,6 +556,8 @@ header .wordmark:hover .bloom{transform:rotate(135deg)}
 <span class="openbrief" aria-hidden="true"><svg width=".78em" height=".78em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a>
 </div>
 </section>
+<div id="endFold">
+<svg id="pinLights" viewBox="0 0 1440 270" aria-hidden="true"><g fill="#ffefc3"><path id="glintEnd" d="M0 -7 Q1 -1 5 0 Q1 1 0 7 Q-1 1 -5 0 Q-1 -1 0 -7"/><use href="#glintEnd" x="555" y="146"/><use href="#glintEnd" x="904" y="119"/><use href="#glintEnd" x="354" y="84" opacity=".64"/><use href="#glintEnd" x="1172" y="132" opacity=".75"/></g><g fill="#ffe1ce"><circle cx="98" cy="146" r="1.5499999999999998" opacity="0.79"/><circle cx="189" cy="108" r="1.0" opacity="0.8700000000000001"/><circle cx="312" cy="135" r="1.0" opacity="0.7100000000000001"/><circle cx="389" cy="81" r="1.5499999999999998" opacity="0.8700000000000001"/><circle cx="424" cy="162" r="1.5499999999999998" opacity="0.8700000000000001"/><circle cx="530" cy="122" r="1.5499999999999998" opacity="0.55"/><circle cx="602" cy="100" r="1.5499999999999998" opacity="0.7100000000000001"/><circle cx="631" cy="51" r="1.5499999999999998" opacity="0.63"/><circle cx="702" cy="82" r="1.0" opacity="0.7100000000000001"/><circle cx="828" cy="59" r="1.0" opacity="0.79"/><circle cx="885" cy="140" r="1.0" opacity="0.55"/><circle cx="947" cy="68" r="1.5499999999999998" opacity="0.7100000000000001"/><circle cx="1009" cy="144" r="1.5499999999999998" opacity="0.8700000000000001"/><circle cx="1148" cy="112" r="1.5499999999999998" opacity="0.79"/><circle cx="1212" cy="167" r="1.0" opacity="0.7100000000000001"/><circle cx="1310" cy="128" r="1.5499999999999998" opacity="0.55"/></g></svg>
 <section id="about">
 <svg class="stroke" viewBox="0 0 480 290" fill="none" aria-hidden="true"><path pathLength="1" stroke="#1a2ffb" stroke-width="5" stroke-dasharray=".009 .024" stroke-linecap="round" d="M-12 198Q69 115 178 130C369 157 281 267 212 197C157 136 227 24 397 65"/><use id="flying" href="#bug" transform="translate(405 62) rotate(63) scale(.61)"/></svg>
 <h2 class="display"><span><em>A bit</em></span><span><em>about me</em></span></h2>
@@ -563,6 +586,7 @@ header .wordmark:hover .bloom{transform:rotate(135deg)}
  </svg></div>
  <div class="foot-actions"><a class="profile" href="https://github.com/StephanieUu">GitHub <span aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 14L14 2M3 2H14V13"/></svg></span></a><a href="#top" class="up">Back to top ↑</a></div>
 </footer>
+</div>
 <dialog id="case"><button class="leave" aria-label="Close project">×</button><div id="target"></div><button class="next">Next project ↗︎</button></dialog>
 <template id="case-stereospace"><div class="copy">
 <h2>Which pixels count?</h2>
