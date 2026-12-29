@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>StereoSpace — Jiahui Xu</title>
+  <title>StereoSpace | Jiahui Xu</title>
   <meta name="description" content="StereoSpace: Stereo depth estimation, 3D back-projection, and failure-aware benchmarking. Why mean disparity error alone selects the wrong stereo matcher across 15 Middlebury trainingQ pairs." />
   <link rel="canonical" href="https://stephanieuu.github.io/work/stereospace/" />
-  <meta property="og:title" content="StereoSpace — Jiahui Xu" />
+  <meta property="og:title" content="StereoSpace | Jiahui Xu" />
   <meta property="og:description" content="StereoSpace: Stereo depth estimation, 3D back-projection, and failure-aware benchmarking. Why mean disparity error alone selects the wrong stereo matcher across 15 Middlebury trainingQ pairs." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stephanieuu.github.io/work/stereospace/" />
@@ -91,7 +91,7 @@
         </div>
 
         <div class="role-strip">
-          <div><strong>Role:</strong> <span>Independent project — calibration &amp; PFM I/O, OpenCV matcher evaluation harness, metric 3D back-projection, and local Streamlit/Plotly inspection app (AI coding tools assisted with implementation, debugging, tests, and docs).</span></div>
+          <div><strong>Role:</strong> <span>I built the calibration and PFM file handling, the OpenCV evaluation pipeline, metric 3D back-projection and a local inspection app using Streamlit and Plotly. AI coding tools helped with implementation, debugging, testing and documentation.</span></div>
           <div><strong>Stack:</strong> <span class="mono">Python 3.13, OpenCV 5.1, NumPy, Pandas, Plotly, Streamlit, pytest</span></div>
         </div>
 
@@ -457,7 +457,7 @@
 </section>
         <div class="prose-block">
           <h2>Failure under lighting shift: PianoL (453, 93)</h2>
-          <p>Between Piano and its lighting variant PianoL, StereoSGBM&#x27;s failure rate jumped from 24.72% to 51.82% (+27.10 pp). At pixel (453, 93), it predicted 75.125 px (1.193 m) against a 16.747 px (2.641 m) reference: the 11×11 patch is nearly flat (std 1.6), giving a 3.7 intensity difference at the wrong match versus 29.1 at the true one—a single-case observation of intensity mismatch.</p>
+          <p>Between Piano and its lighting variant PianoL, StereoSGBM&#x27;s failure rate jumped from 24.72% to 51.82% (+27.10 pp). At pixel (453, 93), it predicted 75.125 px (1.193 m) against a 16.747 px (2.641 m) reference: the 11×11 patch is nearly flat (std 1.6), giving a 3.7 intensity difference at the wrong match versus 29.1 at the true one. This example illustrates an intensity mismatch at one pixel.</p>
         </div>
         <div class="case-figure-band">
           <figure class="media-frame">

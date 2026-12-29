@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>IssuePilot — Jiahui Xu</title>
-  <meta name="description" content="IssuePilot: Human-in-the-loop GitHub issue triage and cross-repository audit. Why a 0.797 macro-F1 classifier still drops to 0.605 on unseen repositories—and how the review UI keeps maintainers in control." />
+  <title>IssuePilot | Jiahui Xu</title>
+  <meta name="description" content="IssuePilot helps maintainers review GitHub issues. See why macro-F1 fell from 0.797 to 0.605 on unseen repositories and how reviewers can correct suggestions." />
   <link rel="canonical" href="https://stephanieuu.github.io/work/issuepilot/" />
-  <meta property="og:title" content="IssuePilot — Jiahui Xu" />
-  <meta property="og:description" content="IssuePilot: Human-in-the-loop GitHub issue triage and cross-repository audit. Why a 0.797 macro-F1 classifier still drops to 0.605 on unseen repositories—and how the review UI keeps maintainers in control." />
+  <meta property="og:title" content="IssuePilot | Jiahui Xu" />
+  <meta property="og:description" content="IssuePilot helps maintainers review GitHub issues. See why macro-F1 fell from 0.797 to 0.605 on unseen repositories and how reviewers can correct suggestions." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stephanieuu.github.io/work/issuepilot/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -91,7 +91,7 @@
         </div>
 
         <div class="role-strip">
-          <div><strong>Role:</strong> <span>Independent portfolio project — read-only GitHub importer, TF-IDF + Logistic Regression classifier, MiniLM duplicate candidate retrieval, local SQLite audit log, Streamlit review UI, and V2 repository-holdout evaluation.</span></div>
+          <div><strong>Role:</strong> <span>I built IssuePilot independently, including the read-only GitHub importer, the TF-IDF and logistic regression classifier, and duplicate candidate retrieval with MiniLM. I also built the Streamlit review interface and local SQLite audit log, then evaluated V2 by holding out one repository at a time.</span></div>
           <div><strong>Stack:</strong> <span class="mono">Python 3.11, Streamlit, scikit-learn, sentence-transformers (MiniLM), SQLite, pytest, Ruff</span></div>
         </div>
 
@@ -101,7 +101,7 @@
         </div>
         <div class="prose-block">
           <h2>Cross-repository drop: 0.797 to 0.605 macro-F1</h2>
-          <p>On the measured V2 snapshot of 609 public issues across four repositories (vscode, streamlit, pandas, scikit-learn; 487 train / 122 held out with zero exact-duplicate leakage), the TF-IDF and Logistic Regression classifier achieved 0.811475 accuracy and 0.796815 macro-F1 on a stratified random split. Holding out one repository at a time lowered pooled performance to 0.676519 accuracy and 0.604946 macro-F1—a 19.2-point macro-F1 drop showing that label vocabularies and issue templates shift sharply between projects.</p>
+          <p>On the measured V2 snapshot of 609 public issues across four repositories (vscode, streamlit, pandas, scikit-learn; 487 train / 122 held out with zero exact-duplicate leakage), the TF-IDF and Logistic Regression classifier achieved 0.811475 accuracy and 0.796815 macro-F1 on a stratified random split. Holding out one repository at a time lowered pooled performance to 0.676519 accuracy and 0.604946 macro-F1. The score fell by 19.2 percentage points. Differences in labels and issue templates may explain some of the drop.</p>
         </div>
         <div class="case-figure-band">
           <figure class="media-frame">
@@ -121,7 +121,7 @@
         </div>
         <div class="prose-block">
           <h2>Local-first limits and privacy boundaries</h2>
-          <p>GitHub access stays strictly read-only, datasets and model caches remain ignored locally, and pattern-based redaction has limited coverage on self-disclosed text in public issues. IssuePilot is a completed local portfolio MVP inspired by publicly documented BUILDARENA 2026 themes—unaffiliated with BUILDARENA, with no production deployment or recorded external maintainer usage.</p>
+          <p>GitHub access stays strictly read-only, datasets and model caches remain ignored locally, and pattern-based redaction has limited coverage on self-disclosed text in public issues. IssuePilot is a completed local portfolio MVP inspired by publicly documented BUILDARENA 2026 themes. It has no affiliation with BUILDARENA. I have not deployed it to production or recorded use by external maintainers.</p>
         </div>
 
       </div>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SignTrack — Jiahui Xu</title>
+  <title>SignTrack | Jiahui Xu</title>
   <meta name="description" content="SignTrack: Decoupled CPU hand tracking and participant-separated ASL sign classification. Separating live MediaPipe webcam hand tracking from an offline six-class ASL baseline that drops 7.70 pp on unseen signers." />
   <link rel="canonical" href="https://stephanieuu.github.io/work/signtrack/" />
-  <meta property="og:title" content="SignTrack — Jiahui Xu" />
+  <meta property="og:title" content="SignTrack | Jiahui Xu" />
   <meta property="og:description" content="SignTrack: Decoupled CPU hand tracking and participant-separated ASL sign classification. Separating live MediaPipe webcam hand tracking from an offline six-class ASL baseline that drops 7.70 pp on unseen signers." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://stephanieuu.github.io/work/signtrack/" />
@@ -91,7 +91,7 @@
         </div>
 
         <div class="role-strip">
-          <div><strong>Role:</strong> <span>Independent MSc portfolio project — OpenCV/MediaPipe live tracking wrapper, Kaggle subset export script, wrist-centred 2D landmark feature pipeline, and participant-separated Random Forest evaluation.</span></div>
+          <div><strong>Role:</strong> <span>I built the live tracking wrapper with OpenCV and MediaPipe, exported a subset of the Kaggle data and extracted wrist-centred 2D features. I evaluated the Random Forest on participants excluded from training.</span></div>
           <div><strong>Stack:</strong> <span class="mono">Python 3.13, MediaPipe Tasks 1.5, OpenCV, scikit-learn, Parquet, unittest</span></div>
         </div>
 
@@ -120,7 +120,7 @@
         </div>
         <div class="prose-block">
           <h2>Generalising to unseen signers: −7.70 pp test gap</h2>
-          <p>All 21 participants were split with zero overlap: 13 train (1,463 sequences), 4 validation (478), and 4 held-out test (445). Dropping noisy single-frame z coordinates raised validation Random Forest macro-F1 from 0.6738 (xyz) to 0.7150 (xy, 335 wrist-centred, palm-scaled features) at 71.97% accuracy. Evaluating the frozen model once on held-out signers dropped accuracy to 64.27% (286/445, 0.6263 macro-F1)—a 7.70 pp gap.</p>
+          <p>All 21 participants were split with zero overlap: 13 train (1,463 sequences), 4 validation (478), and 4 held-out test (445). Dropping noisy single-frame z coordinates raised validation Random Forest macro-F1 from 0.6738 (xyz) to 0.7150 (xy, 335 wrist-centred, palm-scaled features) at 71.97% accuracy. Evaluating the frozen model once on held-out signers dropped accuracy to 64.27% (286/445, 0.6263 macro-F1). This was 7.70 percentage points below validation accuracy.</p>
         </div>
         <div class="case-figure-band" style="max-width:760px">
           <figure class="media-frame">
@@ -136,7 +136,7 @@
         </div>
         <div class="prose-block">
           <h2>Face-adjacent confusions and scope limits</h2>
-          <p>Test recall held up for bird (92.2%), water (87.7%), and home (83.3%), but fell on finish (47.7%), listen (38.8%), and drink (37.2%, with 35/78 predicted as home)—likely because omitting facial landmarks and wrist-centring removes hand-to-face location cues. No raw competition samples, webcam frames, or model weights are redistributed.</p>
+          <p>Test recall held up for bird (92.2%), water (87.7%), and home (83.3%), but fell on finish (47.7%), listen (38.8%), and drink (37.2%, with 35/78 predicted as home). One possible explanation is that centring the landmarks on the wrist and excluding facial landmarks removed cues about the hand’s position relative to the face. No raw competition samples, webcam frames, or model weights are redistributed.</p>
         </div>
         <aside class="attribution-box"><strong>Data &amp; provenance notice:</strong> Offline classification uses aggregate metrics derived from a compact subset exported under Kaggle&#x27;s asl-signs competition rules; no raw dataset files or pretrained weights are included. Independent educational research, unaffiliated with Google.</aside>
       </div>
